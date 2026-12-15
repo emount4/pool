@@ -1,0 +1,12 @@
+<resources>
+    <color name="primary">#176760</color>
+    <color name="primary_dark">#104C46</color>
+    <color name="secondary">#176760</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="background">#F1F6F5</color>
+    <color name="ink">#172D2B</color>
+    <color name="muted">#46615E</color>
+    <color name="outline">#CBDAD7</color>
+    <color name="tint">#DDEFEA</color>
+    <color name="danger">#AE303F</color>
+</resources>
